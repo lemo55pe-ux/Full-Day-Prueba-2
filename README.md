@@ -1,5 +1,3 @@
-Dashboard/
-
 │── index.html
 │── css/
 │     style.css
